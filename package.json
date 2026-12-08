@@ -1,0 +1,21 @@
+{
+  "name": "blitzparse-cli",
+  "version": "1.0.0",
+  "description": "Fast zero-dependency data parsing, serialization & scraping utility",
+  "type": "module",
+  "bin": {
+    "blitzparse": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cli",
+    "parser",
+    "scraper",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "Suman Mehta",
+  "license": "MIT"
+}
